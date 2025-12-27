@@ -1,6 +1,6 @@
 # Frontend Mentor – Result Summary Card
 
-This is a solution to the [Result_Summary-Card on FrontendMentor](https://www.frontendmentor.io/challenges/newsletter-signup-form-with-success-message-3FC1AZbNrv).
+This is a solution to the [Result_Summary-Card on FrontendMentor](https://www.frontendmentor.io/challenges/results-summary-component-CE_K6s0maV).
 
 ## Overview
 
@@ -18,7 +18,7 @@ Users should be able to:
 ### Links
 
 * Solution URL: [My solution on Frontend Mentor](https://www.frontendmentor.io/solutions/newsletter-sign-up-form-yqc6Lltbs7)
-* Live Site URL: [Live site](https://petroczibalazs.github.io/newsletter-sign-up-form--PB/)
+* Live Site URL: [Live site](https://petroczibalazs.github.io/Result_Summary-Card/)
 
 ## My process
 
